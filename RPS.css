@@ -1,0 +1,118 @@
+body {
+  background-color: rgb(25, 25, 25);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 50px;
+}
+
+.title {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.move-icon {
+  height: 70px;
+}
+
+.move-emoji {
+  font-size: 70px;
+  line-height: 1;
+  display: inline-block;
+}
+
+.move-button {
+  background-color: transparent;
+  border: 4px solid white;
+  height: 160px;
+  width: 160px;
+  border-radius: 80px;
+  cursor: pointer;
+  margin-right: 24px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.move-button:hover {
+  transform: scale(1.05);
+  border-color: gold;
+}
+
+.game-result-card {
+  margin-top: 44px;
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 32px 40px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.result {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0 0 16px 0;
+  color: white;
+  min-height: 1.4em;
+}
+
+.result:not(:empty) {
+  color: #f0c14b;
+  text-shadow: 0 0 20px rgba(240, 193, 75, 0.3);
+}
+
+.js-move-display {
+  margin: 0 0 20px 0;
+  font-size: 22px;
+  color: rgba(255, 255, 255, 0.85);
+  min-height: 1.2em;
+}
+
+.js-move-display img {
+  vertical-align: middle;
+  margin: 0 8px;
+  height: 44px;
+}
+
+.score {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  letter-spacing: 0.02em;
+}
+
+.reset-button,
+.auto-play-button,
+.stop-button {
+  background-color: white;
+  color: rgb(40, 40, 40);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  font-size: 18px;
+  font-weight: 600;
+  padding: 14px 28px;
+  cursor: pointer;
+  margin-top: 40px;
+  margin-right: 14px;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s, box-shadow 0.25s, transform 0.15s;
+}
+
+.reset-button:hover,
+.auto-play-button:hover,
+.stop-button:hover {
+  background-color: gold;
+  color: black;
+  border-color: rgba(0, 0, 0, 0.2);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transform: translateY(-1px);
+}
+
+.reset-button:active,
+.auto-play-button:active,
+.stop-button:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.15);
+}

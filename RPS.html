@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="rps.css">
+  <title>Rock Paper Scissors Game</title>
+</head>
+<body>
+  <p class="title">Play Rock-Paper-Scissors With Computer!</p>
+
+  <button onclick="result('rock');" class="move-button">
+    <img src="rock-emoji.png" alt="Rock" class="move-icon">
+  </button>
+
+  <button onclick="result('paper');" class="move-button">
+    <img src="paper-emoji.png" alt="Paper" class="move-icon">
+  </button>
+
+  <button onclick="result('scissors');" class="move-button">
+    <img src="scissors-emoji.png" alt="Scissors" class="move-icon">
+  </button>
+
+  <div class="game-result-card">
+    <p class="js-result result"></p>
+    <p class="js-move js-move-display"></p>
+    <p class="js-score score"></p>
+  </div>
+
+  <button onclick="resetScore();" class="reset-button">
+    Reset Score
+  </button>
+
+  <button class="auto-play-button" onclick="autoplay();">
+    Auto Play
+  </button>
+
+  <button class="stop-button" onclick="stopAutoplay();">
+    Stop
+  </button>
+  <script src="RPS.js"></script>
+</body>
+</html>
